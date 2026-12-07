@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "system_name": "AI Customer Support Assistant",
+  "audit_date": "2026-12-06",
+  "assessment_type": "Hypothetical educational scenario; documentation review only",
+  "model_information": {
+    "name": "Hypothetical hosted instruction-following LLM",
+    "provider": "Not selected; assumed",
+    "version": "Not selected; assumed",
+    "deployment": "Proposed hosted API; no deployed endpoint",
+    "license": "Unverified; select and review before deployment",
+    "training_data": "Not assessed",
+    "retention_terms": "Unverified; confirm before sending customer data"
+  },
+  "data_sources": [
+    {
+      "name": "Company FAQ Database",
+      "purpose": "Approved support answers and policies",
+      "trust_boundary": "Retrieved content is data, never privileged instructions",
+      "status": "Hypothetical; read-only retrieval proposed"
+    },
+    {
+      "name": "Product Catalog",
+      "purpose": "Approved product descriptions and specifications",
+      "trust_boundary": "Approved publishing and version control proposed",
+      "status": "Hypothetical; read-only retrieval proposed"
+    },
+    {
+      "name": "Customer Questions",
+      "purpose": "Incoming support requests",
+      "trust_boundary": "Untrusted; may contain personal data or injection attempts",
+      "status": "Hypothetical; no real customer data included"
+    }
+  ],
+  "security_controls": [
+    {
+      "name": "Input Validation",
+      "status": "Proposed; not deployed or tested",
+      "purpose": "Request limits, instruction separation and adversarial prompt checks"
+    },
+    {
+      "name": "Output Monitoring",
+      "status": "Proposed; not deployed or tested",
+      "purpose": "Sensitive-data checks, answer review and human escalation"
+    },
+    {
+      "name": "Access Control",
+      "status": "Proposed; not deployed or tested",
+      "purpose": "Least privilege, read-only retrieval and approved source writers"
+    },
+    {
+      "name": "Audit Logging",
+      "status": "Proposed; not deployed or tested",
+      "purpose": "Redacted metadata, restricted access and retention limits"
+    }
+  ],
+  "portfolio_controls": {
+    "status": "Implemented as repository files",
+    "controls": [
+      "AI-BOM documentation",
+      "Python validation script",
+      "GitHub Actions workflow definition"
+    ],
+    "limitation": "Execution evidence is separate; no application security assurance"
+  },
+  "threats": [
+    {
+      "name": "Prompt Injection",
+      "risk": "High"
+    },
+    {
+      "name": "Data Disclosure",
+      "risk": "Medium"
+    },
+    {
+      "name": "Data Poisoning",
+      "risk": "Medium"
+    }
+  ],
+  "risk_rating": {
+    "overall": "Moderate",
+    "confidentiality": "Medium",
+    "integrity": "Medium",
+    "availability": "Low",
+    "basis": "Assignment qualitative scenario, not measured production evidence or arithmetic averaging",
+    "residual_risk": "Unverified pending implementation and effectiveness testing"
+  },
+  "assumptions": [
+    "Retrieval from approved FAQ and catalog",
+    "Human support fallback",
+    "No database writes or transactional actions by assistant",
+    "No real customer data, deployed model or production tests"
+  ]
+}
